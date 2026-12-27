@@ -17,6 +17,7 @@ Maintained by [Pwned Labs](https://pwnedlabs.io). Our own training is listed alo
 | [Web LLM attacks](https://portswigger.net/web-security/llm-attacks) from the PortSwigger Web Security Academy | Hosted, free | LLM features inside web applications, including excessive agency, insecure output handling and indirect prompt injection. |
 | [Prompt Airlines](https://promptairlines.com) from Wiz | Hosted, free | A CTF where you talk a customer service bot into handing over a free (fictional) airline ticket. |
 | [Pwned Labs AI security labs](https://pwnedlabs.io/explore) (ours) | Hosted | AI and agentic attack scenarios in live environments, next to the cloud labs they often depend on. |
+| [SentinelGoat](https://kagex.ai/products/sentinelgoat) from KageX | Hosted, free | Prompt attacks on 15 AI wardens in a browser CTF, from direct injection and guardrail bypass to RAG and memory poisoning, MCP tool poisoning and multi-agent handoffs. Needs a free account. |
 
 ## Tools for AI red teaming
 
